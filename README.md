@@ -1,0 +1,1 @@
+Los archivos del aplicativo biblioteca se han trabajado de forma diferente con la intencion de tener todo organizado por si se requiere de algun cambio, y no afecte en gran medida a la estructura de todo el documento.
